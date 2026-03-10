@@ -1,0 +1,61 @@
+body{
+  margin: 0;
+}
+
+.app {
+  font-family: Arial;
+  background-color: rgb(255, 255, 255);
+}
+
+
+
+
+.menub{
+  margin: 10px;
+  background-color: rgb(215, 214, 172);
+  border-radius: 10px;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.menu {
+  margin: 1 0px;
+  background: rgb(215, 214, 172);
+  color: rgb(1, 1, 1);
+  width: 200px;
+  border-radius: 5px;
+}
+
+.tabs button {
+  margin: 5px;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+.g{
+  background-color: gray;
+}
+.t {
+  background-color: rgb(224, 44, 149);
+}
+.p{
+  background-color: cadetblue;
+}
+
+.accordion {
+  margin-top: 20px;
+}
+
+.pergunta {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 5px;
+  border-radius: 8px;
+  width: 500px;
+  background-color: burlywood;
+}
+
+.pergunta h3 {
+  cursor: pointer;
+}
+
